@@ -1,0 +1,48 @@
+body{
+    margin:0;
+    padding:40px;
+    background : linear-gradient(to right,#cbc5cd,#c5cacd);
+   
+}
+.index-heading{
+    text-align: center;
+    align-items: center;
+      font-size: 45px;
+    color: rgb(103, 98, 144);
+    
+}
+.index-img{
+    align-items: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 150px;
+    height: 150px;
+    border: 5px solid #eeeeee;
+    border-radius: 100px;
+    
+}
+.dashboard{
+   display: flex;
+    gap: 20px; /* reduced from 40px */
+    justify-content: center;
+    align-items: center;
+}
+.index-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 200px; /* optional: adjust as needed */
+    background-color: #958989;
+    border: 2px solid #988898;
+    border-radius: 16px;
+    box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    text-decoration: none;
+}
+.index-card:hover {
+    transform: scale(1.1);
+    overscroll-behavior-x: 0px 12px 32px rgb(0,0,1.5);
+    border: 2px solid #626a6f;
+    background: radial-gradient(#5a495a,#89a685);
+}

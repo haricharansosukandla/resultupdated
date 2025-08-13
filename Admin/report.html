@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reports</title>
+<link rel="stylesheet" href="Style/admin.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 class="ind-heading">Reports</h1>
+  </header>
+
+  <div class="card filters">
+    <h2>Filter Reports</h2>
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Department</label>
+        <select>
+          <option>All</option>
+          <option> Science</option>
+          <option>dti</option>
+        </select>+
+      </div>
+      <div class="form-group">
+        <label>Course</label>
+        <select>
+          <option>All</option>
+          <option>24dr232</option>
+          <option>24dr332</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Academic Year</label>
+        <select>
+          <option>All</option>
+          <option>2024-25</option>
+          <option>2025-26</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Semester</label>
+        <select>
+          <option>All</option>
+          <option>1</option>
+          <option>2</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Grade Range</label>
+        <select>
+          <option>All</option>
+          <option>A-B</option>
+          <option>C-D</option>
+          <option>F</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active">Course</button>
+    <button class="tab">Student</button>
+    <button class="tab">Faculty</button>
+  </div>
+
+  <div class="card">
+    <h2>Course-wise Report</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Students</th>
+          <th>Ave Marks</th>
+          <th>Pass percentage</th>
+          <th>Top Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cr23</td>
+          <td><span class="badge">45</span></td>
+          <td>79</td>
+          <td>95%</td>
+          <td>A</td>
+        </tr>
+        <tr>
+          <td>BUd20</td>
+          <td><span class="badge">38</span></td>
+          <td>72</td>
+          <td>88%</td>
+          <td>B</td>
+        </tr>
+        <tr class="subtotal">
+          <td>Total</td>
+          <td><span class="badge">83</span></td>
+          <td>-</td>
+          <td>-</td>
+          <td>-</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>
